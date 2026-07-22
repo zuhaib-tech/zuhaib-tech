@@ -22,14 +22,14 @@
 ### 👤 Who I Am
 
 ```typescript
-const zuhaibAnwar = {
+const MuhammadZuhaibAnwar = {
   title: "Full Stack Developer",
   stack: {
     languages: ["C++", "JavaScript", "Python", "SQL", "PHP", "Dart"],
     frontend: ["HTML", "CSS", "React", "Next.js", "Tailwind CSS"],
     backend: ["Node.js", "Express.js"],
     database: ["MySQL", "PostgreSQL", "MongoDB", "Firebase", "Supabase"],
-    ai: ["OpenAI API", "LLMs", "Chatbots"],
+    AI: ["OpenAI API", "LLMs", "Chatbots"],
     tools: ["Git", "GitHub", "VS Code", "Android Studio"],
   },
   launchedProjects: [
@@ -69,9 +69,9 @@ A full-stack e-commerce web application with secure authentication, product mana
 
 | Layer | Technology |
 |---|---|
-| Frontend | React, Tailwind CSS |
-| Backend | Node.js, Express.js |
-| Database | MongoDB / MySQL |
+| Frontend | HTML, Tailwind CSS |
+| Backend | Python, Flask |
+| Database | PostgreSQL |
 
 💻 [Code](https://github.com/zuhaib-tech/BiggyStore)
 
@@ -84,7 +84,9 @@ An interactive CSV analytics dashboard that visualizes uploaded data with dynami
 
 | Layer | Technology |
 |---|---|
-| Frontend | React, Next.js |
+| Frontend | HTML, CSS, JavaScript |
+| Backend | PHP (XAMPP Server) |
+| Database | MYsql |
 | Visualization | Charts & Dynamic Filtering |
 | Data | CSV Parsing / Analytics |
 
@@ -108,9 +110,9 @@ An interactive CSV analytics dashboard that visualizes uploaded data with dynami
 
 ![Backend](https://skillicons.dev/icons?i=nodejs,express)
 
-**AI / Database**
+**Database**
 
-![AI & DB](https://skillicons.dev/icons?i=openai,mysql,postgres,mongodb,firebase,supabase)
+![AI & DB](https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase)
 
 **Dev Tools**
 
